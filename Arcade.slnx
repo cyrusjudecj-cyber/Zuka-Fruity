@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Arcade/Arcade.vcxproj" Id="47137fb0-0a79-408e-aaeb-b2e4adc6a3ac" />
+</Solution>

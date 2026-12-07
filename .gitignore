@@ -1,0 +1,25 @@
+# Build outputs
+x64/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.tlog
+*.recipe
+*.log
+*.Build.CppClean.log
+*.vcxproj.user
+*.vcxproj.FileListAbsolute.txt
+
+# Visual Studio
+.vs/
+
+# Local agent / chat workspace
+.freebuff/
+.cloud-attachments/
+
+# OS junk
+Thumbs.db
+desktop.ini
